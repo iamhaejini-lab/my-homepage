@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>내 홈페이지</title>
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <header class="header">
+    <div class="logo">My Homepage</div>
+
+    <nav class="nav">
+  <a href="#about">소개</a>
+  <a href="#services">서비스</a>
+  <a href="#downloads">자료실</a>
+  <a href="#upload">업로드</a>
+  <a href="#contact">문의</a>
+</nav>
+  </header>
+
+  <section class="hero">
+    <h1>안녕하세요, 나의 홈페이지입니다</h1>
+    <p>HTML, CSS, JavaScript로 직접 만든 첫 번째 홈페이지입니다.</p>
+    <button onclick="showMessage()">시작하기</button>
+  </section>
+
+  <section id="about" class="section">
+    <h2>소개</h2>
+    <p>
+     강사 이해진의 공간입니다.
+    </p>
+  </section>
+
+  <section id="services" class="section gray">
+    <h2>서비스</h2>
+
+    <div class="card-container">
+      <div class="card">
+        <h3>서비스 1</h3>
+        <p>첫 번째 서비스에 대한 설명입니다.</p>
+      </div>
+
+      <div class="card">
+        <h3>서비스 2</h3>
+        <p>두 번째 서비스에 대한 설명입니다.</p>
+      </div>
+
+      <div class="card">
+        <h3>서비스 3</h3>
+        <p>세 번째 서비스에 대한 설명입니다.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="downloads" class="section">
+  <h2>자료실</h2>
+  <p>필요한 파일을 다운로드할 수 있습니다.</p>
+
+  <div class="download-list">
+    <a class="download-btn" href="files/guide.pdf" download>
+      안내문 PDF 다운로드
+    </a>
+
+    
+    <a class="download-btn" href="files/sample.zip" download>
+      샘플 ZIP 파일 다운로드
+    </a>
+  </div>
+  </section>
+
+  <section id="contact" class="section">
+    <h2>문의</h2>
+    <p>이메일: example@email.com</p>
+    <p>전화번호: 010-1234-5678</p>
+  </section>
+
+  <footer class="footer">
+    <p>© 2026 My Homepage. All rights reserved.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
